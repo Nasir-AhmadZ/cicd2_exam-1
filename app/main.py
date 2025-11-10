@@ -11,7 +11,7 @@ from sqlalchemy.exc import IntegrityError
 
 from app.database import engine, SessionLocal
 from app.models import Base
-#from app.schemas import 
+from app.schemas import 
 
 @asynccontextmanager
 async def lifespan(app: FastAPI):
